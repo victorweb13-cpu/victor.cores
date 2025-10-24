@@ -1,0 +1,53 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: #f5f5f5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Título principal */
+h1 {
+  background-color: #333;
+  color: white;
+  padding: 20px 0;
+  margin: 0;
+}
+
+/* Subtítulo */
+h2 {
+  margin-top: 20px;
+  font-weight: normal; /* Altera o peso da fonte para normal em todos os títulos */
+}
+
+/* Estilo das imagens */
+img {
+  width: 200px; /* Define largura das imagens */
+  height: 200px; /* Define altura das imagens */
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Cores personalizadas para cada título com texto na cor correspondente */
+#red {
+  color: red;
+}
+
+#blue {
+  color: blue;
+}
+
+#orange {
+  color: orange;
+}
+
+#green {
+  color: green;
+}
+
+#yellow {
+  color: goldenrod;
+}
